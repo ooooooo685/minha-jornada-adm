@@ -1,0 +1,8 @@
+MINHA JORNADA ADM — Publicação gratuita
+1. Crie uma conta em https://github.com e um repositório público chamado minha-jornada-adm.
+2. Extraia este ZIP e envie os arquivos index.html, manifest.webmanifest, sw.js e os dois ícones PNG para a raiz do repositório (Add file > Upload files > Commit changes).
+3. Em Settings > Pages, selecione Deploy from a branch, main e / (root). Salve.
+4. Aguarde o endereço HTTPS aparecer em Pages e abra-o.
+5. Android: Chrome > menu > Instalar aplicativo. iPhone: Safari > Compartilhar > Adicionar à Tela de Início.
+6. Teste o modo offline depois do primeiro acesso completo.
+Dados locais: exporte o progresso no aplicativo para fazer backup ou mudar de aparelho. Não há integração com SIGAA. A mudança do arquivo local para o site exige importar o backup. Valide a matriz com a coordenação antes da divulgação.
