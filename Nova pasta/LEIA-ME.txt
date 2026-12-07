@@ -1,0 +1,2 @@
+Minha Jornada ADM – versão azul-marinho
+Envie index.html, manifest.webmanifest, sw.js e os dois ícones à raiz do mesmo repositório GitHub. O armazenamento local mantém a mesma chave da versão anterior. Aguarde a publicação e reabra o aplicativo online para atualizar o cache. Exporte o progresso antes de atualizar.
